@@ -1,0 +1,51 @@
+/* Rainbow text animation */
+.rainbow-text {
+  background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: moveGradient 6s linear infinite;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(45deg, #ff0066, #ffcc00, #00ffcc, #6600ff);
+  background-size: 400% 400%;
+  animation: moveGradient 10s ease infinite;
+}
+
+@keyframes moveGradient {
+  0% { background-position: 0% 50%;}
+  50% { background-position: 100% 50%;}
+  100% { background-position: 0% 50%;}
+}
+
+.category-card {
+  transition: transform 0.3s ease;
+}
+.category-card:hover {
+  transform: scale(1.05);
+  background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+}
+
+.gallery-img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.gallery-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+/* Responsive */
+@media (max-width: 450px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+  .gallery-img {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}

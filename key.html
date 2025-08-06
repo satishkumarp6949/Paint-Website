@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spray Paint - Paint Studio</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+       /* Rainbow text */
+    .rainbow-text {
+      background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: rainbow 6s linear infinite;
+    }
+
+    @keyframes rainbow {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+
+    .navbar {
+      background-color: rgba(0, 0, 0, 0.8);
+    }
+
+    .navbar-brand,
+    .nav-link {
+      color: #fff !important;
+      font-weight: bold;
+    }
+
+    header {
+      background: linear-gradient(45deg, #ff416c, #ff4b2b);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+
+    .spray-card {
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+      transition: all 0.4s ease;
+      background: #fff;
+    }
+
+    .spray-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+
+    .spray-img {
+      height: 220px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 450px) {
+      header {
+        padding: 40px 10px;
+      }
+
+      .navbar-brand {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+ <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand rainbow-text fw-bold" href="index.html">ColorSplash</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navInterior">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navInterior">
+        <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+     <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+           Products
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="interior.html">Interior</a></li>
+            <li><a class="dropdown-item" href="exteror.html">Exterior</a></li>
+            <li><a class="dropdown-item" href="wall.html">Wall Textures</a></li>
+                <li><a class="dropdown-item active" href="Key.html">Spray Paint</a></li>
+          </ul>
+        </li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>  
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1 class="display-4 fw-bold rainbow-text">Spray Paint Collection</h1>
+    <p>Add a splash of creativity with our vibrant spray paints!</p>
+  </header>
+
+  <!-- Spray Paint Products -->
+  <div class="container py-5">
+    <div class="row g-4">
+
+      <!-- Spray Paint Card 1 -->
+      <div class="col-md-4">
+        <div class="spray-card">
+          <div class="spray-img" style="background-image: url('images/roses-are-red-rr-c23543.webp');"></div>
+          <div class="p-3 text-center">
+            <h5>Glossy Red Spray</h5>
+            <p>Perfect for metal & wood with a shiny finish.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Spray Paint Card 2 -->
+      <div class="col-md-4">
+        <div class="spray-card">
+          <div class="spray-img" style="background-image: url('images/neon-yellow-yy-fed217.webp');"></div>
+          <div class="p-3 text-center">
+            <h5>Neon Glow</h5>
+            <p>Glow-in-the-dark spray for funky walls.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Spray Paint Card 3 -->
+      <div class="col-md-4">
+        <div class="spray-card">
+          <div class="spray-img" style="background-image: url('images/black.webp');"></div>
+          <div class="p-3 text-center">
+            <h5>Matte Black Spray</h5>
+            <p>Ultra-modern matte spray for bold effects.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+ <!-- FOOTER -->
+  <footer class="text-center text-white py-3" style="background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);">
+    <p class="mb-0">© 2025 ColorSplash – Spray Paints Collection</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

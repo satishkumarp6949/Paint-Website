@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us - Paint Studio</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+      color: #333;
+      overflow-x: hidden;
+    }
+    
+  .rainbow-text {
+      background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: rainbow 6s linear infinite;
+    }
+
+
+    .contact-header {
+      background: linear-gradient(to right, #2193b0, #6dd5ed);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+      animation: fadeIn 1s ease-in;
+    }
+
+    .contact-header h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+
+    .contact-header p {
+      font-size: 1.2rem;
+    }
+
+    .form-container {
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      animation: slideIn 1s ease-out;
+    }
+
+    .workers-section {
+      margin-top: 60px;
+      background: #ffe0b2;
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      animation: fadeInUp 1.5s ease;
+    }
+
+    .workers-section h2 {
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+
+    @keyframes slideIn {
+      from { transform: translateX(-50px); opacity: 0; }
+      to   { transform: translateX(0); opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from { transform: translateY(50px); opacity: 0; }
+      to   { transform: translateY(0); opacity: 1; }
+    }
+
+    @media (max-width: 450px) {
+      .contact-header h1 {
+        font-size: 2rem;
+      }
+
+      .form-container {
+        padding: 20px;
+      }
+
+      .workers-section {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+     <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand rainbow-text fw-bold" href="#">ColorSplash</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navInterior">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navInterior">
+        <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+     <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+           Products
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="interior.html">Interior</a></li>
+            <li><a class="dropdown-item" href="exteror.html">Exterior</a></li>
+            <li><a class="dropdown-item" href="wall.html">Wall Textures</a></li>
+                <li><a class="dropdown-item" href="Key.html">Spray Paint</a></li>
+          </ul>
+        </li>
+          <li class="nav-item"><a class="nav-link " href="about.html">About</a></li>  
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Header -->
+  <section class="contact-header">
+    <h1>Contact Us</h1>
+    <p>We’re here to help — whether it’s choosing paint or booking a professional!</p>
+  </section>
+
+  <!-- Contact Form -->
+  <div class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 form-container">
+        <form>
+          <div class="mb-3">
+            <label for="name" class="form-label">Your Full Name</label>
+            <input type="text" class="form-control" id="name" placeholder="John Doe" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="service" class="form-label">Service Interested In</label>
+            <select class="form-select" id="service">
+              <option selected>Choose...</option>
+              <option value="1">Buy Paints</option>
+              <option value="2">Book a Painter</option>
+              <option value="3">Interior/Exterior Consultancy</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Your Message</label>
+            <textarea class="form-control" id="message" rows="4" placeholder="How can we assist you?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary px-4">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Workers Info Section -->
+  <div class="container workers-section">
+    <h2><i class="fas fa-paint-roller me-2"></i>We’ve Got Painters Too!</h2>
+    <p>Need professional help with your walls? We have skilled painting workers ready for interiors, exteriors, and texture applications. Book them directly from here and transform your space without stress.</p>
+  </div>
+
+
+  <!-- FOOTER -->
+  <footer class="text-center text-white py-3" style="background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);">
+    <p class="mb-0">© 2025 ColorSplash. All rights reserved.</p>
+    <div class="social-icons mt-2">
+      <a href="#" class="text-white mx-2"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="text-white mx-2"><i class="fab fa-facebook"></i></a>
+      <a href="#" class="text-white mx-2"><i class="fab fa-twitter"></i></a>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+cx be3r
